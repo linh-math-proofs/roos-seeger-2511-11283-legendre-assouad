@@ -1,0 +1,61 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=green!40!black,urlcolor=blue!45!black]{hyperref}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Sph}{\mathbb{S}}
+\newcommand{\Int}{\operatorname{Int}}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+{\large\bfseries The Legendre--Assouad Conjecture for Spherical and Curved Hypersurface Maximal Functions}\\[2pt]
+{\small Overview of the Research Note \quad $\cdot$ \quad Linh V. H. Le}
+\end{center}
+
+\vspace{-2pt}
+\noindent\textbf{Main Results.}
+Let $d \ge 2$ and let $\Sigma = \partial\Omega_\Sigma \subset \R^d$ be a smooth hypersurface bounding a bounded convex domain $\Omega_\Sigma \ni 0$ with $K_\Sigma > 0$ (no central symmetry), equipped with a smooth positive normalized measure $\sigma_\Sigma$. For any nonempty $E \subset [1,2]$ with $\beta = \dim_{\mathrm{M}} E$, $\Lambda_\delta^{(E)}(\alpha) := \sup_{\delta \le |J| \le 1} |J|^{-\alpha} N(E \cap J, \delta)$, and Legendre--Assouad function $\nu_E^\sharp(\alpha) = \limsup_{\delta \to 0^+} \log\Lambda_\delta^{(E)}(\alpha)/\log(\delta^{-1})$, we resolve Problems~5.1 and~5.4 of Roos and Seeger (arXiv:2511.11283): the $L^p \to L^q$ type set $\mathcal{T}_E^\Sigma$ of $\mathcal{M}_E^\Sigma f(x) = \sup_{t \in E} |\int_\Sigma f(x + t\omega)\,d\sigma_\Sigma(\omega)|$ obeys $\Int(S(E)) \cup [Q_1, Q_{2,\beta}) \subset \mathcal{T}_E^\Sigma \subset \overline{\mathcal{T}_E^\Sigma} = S(E)$, where $S(E) = \{(u,v) \in \mathcal{Q}(\beta,\beta) : \Psi_E(u,v) \le 0\}$ and
+{\setlength{\abovedisplayskip}{4pt}\setlength{\belowdisplayskip}{4pt}%
+\[
+\Psi_E(u,v) := v\,\nu_E^\sharp\!\left(\frac{d-1}{2}\frac{1 - u - v}{v}\right) - \left(\frac{d-1}{2} - \frac{d+1}{2}(u - v)\right) \qquad \Big(u = \frac{1}{p},\; v = \frac{1}{q}\Big).
+\]}%
+\noindent With $\mathcal{L}_E(\alpha,\nu) := \sup_{0 < \delta \le 1} \delta^\nu \Lambda_\delta^{(E)}(\alpha)$, $\alpha_0 := (d-1)(1 - u_0 - v_0)/(2v_0)$, and $\nu_0 := \nu_E^\sharp(\alpha_0)$, on $\partial S(E)$ we prove $\|\mathcal{M}_E^\Sigma\|_{L^{p_0,1} \to L^{q_0,\infty}} \sim \mathcal{L}_E(\alpha_0,\nu_0)^{v_0}$ on Regime~I ($u_0 \in (1/2, 1)$, $u_0 + v_0 \le 1$, $d \ge 2$) and on $\{\Psi_E(u_0,v_0) = 0\}$ in planar Regime~II ($\alpha_0 \in (1/3, 1]$, $\nu_0 - \alpha_0 < 1/3$), unconditional strong type on $(Q_1, Q_{4,\dim_{\mathrm{A}} E})$ and planar $(Q_{2,1}, Q_{4,1})$ (extending S.~Lee, 2003), restricted weak-type failure on $(Q_{4,\dim_{\mathrm{A}} E}, Q_{4,\dim_{\mathrm{qA}} E}]$, and on $(Q_{2,1}, Q_{3,1})$ ($d \ge 3$), $\mathcal{M}_{[1,2]}^\Sigma : L^{d/(d-1), r} \to L^{q_0, s}$ is bounded if and only if $r = 1$ and $1 \le s \le \infty$.
+
+\vspace{2pt}
+\noindent\textbf{Prior Barriers.}
+Anderson--Hughes--Roos--Seeger (2021) and Roos--Seeger (2023) proved $\mathcal{Q}(\beta,\gamma) \subset \overline{\mathcal{T}_E} \subset \mathcal{Q}(\beta,\beta)$ ($\gamma = \dim_{\mathrm{qA}} E$), leaving open the gap $\mathcal{R}(\beta,\gamma) = \mathcal{Q}(\beta,\beta) \setminus \mathcal{Q}(\beta,\gamma)$. Single-scale $TT^*$ settles $u \ge 1/2$ whenever $\beta < d - 1$---hence all of $S(E)$ in $d \ge 3$ via $(0,0)$, since $u(Q_{4,1}) > 1/2$---whereas in $d = 2$, $u(Q_{4,1}) = 2/5 < 1/2$ (and $Q_{2,1}$ at $\beta = 1$ requires $L^5$ decay). Planar conic bilinear restriction ($q_\circ > 10/3$) needs $q_0 = 3 + 3\alpha_0 - \nu_0 > 8/3 + 2\alpha_0$, leaving a shortfall $\nu_0 - \alpha_0 - 1/3 > 0$ whenever $\nu_0 - \alpha_0 > 1/3$.
+
+\vspace{-1pt}
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw=blue!45!black, fill=blue!5, rounded corners=3pt, align=center, font=\scriptsize, inner sep=3pt, minimum height=1.60cm},
+  arr/.style={-{Stealth[length=5pt]}, thick, blue!50!black}
+]
+  \node[box, text width=4.65cm] (b1) at (0,0) {\textbf{1. Geometry \& Necessity (\S2)}\\Closure invariance, perspective\\convexity of $\Psi_E$, curved\\spherical-cap Knapp bounds};
+  \node[box, text width=4.45cm] (b2) at (5.55,0) {\textbf{2. Oscillatory Core (\S3)}\\Polar-dual FTC-before-Fourier\\$TT^*$ + 2D conic bilinear\\restriction ($d \ge 3$, $u \ge \frac{1}{2}$, $\partial S$)};
+  \node[box, text width=4.45cm] (b3) at (11.00,0) {\textbf{3. Planar $u < \frac{1}{2}$ Closure (\S4)}\\Majorant $K_\delta$ + local $L^2 \to L^{q_1}$\\paired with Zahl (2026);\\exact $r$-cancellation};
+  \draw[arr] (b1.east) -- (b2.west);
+  \draw[arr] (b2.east) -- (b3.west);
+\end{tikzpicture}
+\end{center}
+
+\vspace{-2pt}
+\noindent\textbf{Key Mechanisms.}
+\begin{itemize}\setlength{\itemsep}{0pt}\setlength{\topsep}{1pt}\setlength{\parsep}{0pt}
+\item \emph{Polar-dual $TT^*$ and Bourgain $J$-split:} Differentiating in $t$ on $2^{-j}$-grids before Fourier-expanding the amplitude decouples $h_\pm(\xi)$ and yields a shift-invariant $TT^*$ bound via $\Lambda_{2^{-j}}^{(E)}(\alpha_0)$ (dropping $j^{1/2}$ in weak-$L^{q_0}$ for $q_0 > 2$). Paired with a Bourgain $J$-split, this closes all $d \ge 3$, $d = 2$ ($u \ge 1/2$, $\beta < 1$), $\partial_{\mathrm{I}} S(E)$, and $[Q_{2,\beta}, Q_{3,\beta}]$ ($\beta < d - 1$).
+\item \emph{Curved 2D conic bilinear restriction:} Parabolic rescaling reduces curved planar propagators to $1$-homogeneous cone phases governed by Candy (2019) and Jungjin Lee (2011) at $q_\circ \in (10/3, 4)$, yielding sharp $\partial_{\mathrm{II}} S(E)$, curved $(Q_{2,1}, Q_{4,1})$ strong type, and $L^5$ decay $2^{-j/20}$.
+\item \emph{Non-inductive $r$-cancellation in $d = 2$, $u < 1/2$:} A compact-Fourier majorant $K_\delta$ bounds $M_E^{\Sigma,(\delta)}$ in $L^2 \to L^{q_1}(B_r)$ at $q_1 = 2(3 - 2\nu_0)$ with factor $r^{(\alpha_0+\nu_0-1)/(2(3-2\nu_0))}$; squaring into the multiplicity bound gives $|E_B| \lesssim \cdots\, r^{(\alpha_0+\nu_0-1)/(3-2\nu_0)}\mu^{-2}$. Its geometric mean with Zahl's (2026) localized two-ends $C^2$ $r$-ball multiplicity bound ($|E_B| \lesssim \cdots\, r^{-1/2}\mu^{-3/2}$) at weight $\phi = 2(\alpha_0+\nu_0-1)/(2\alpha_0+1)$ cancels $r \in [\delta, 2]$ identically without induction on scales.
+\end{itemize}
+
+\vspace{1pt}
+\noindent\textbf{Exact Trust Boundary.}
+Self-contained analytic proof relying only on standard harmonic analysis and explicitly cited published theorems: Stein (1993) stationary phase; Stein--Weiss (1971) and Grafakos (2014) interpolation; Candy (2019) and Jungjin Lee (2011) (extending S.~Lee, 2006) 2D conic bilinear restriction; and Zahl (2026, Prop.~4.4) planar curve multiplicity. No formalization is claimed.
+
+\end{document}
