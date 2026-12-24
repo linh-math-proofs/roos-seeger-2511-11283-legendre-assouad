@@ -10,7 +10,7 @@ authors:
 abstract: "Let d ≥ 2 and let Σ = ∂Ω_Σ ⊂ ℝ^d be a smooth hypersurface bounding a bounded convex domain Ω_Σ ∋ 0 with strictly positive Gaussian curvature, including S^(d-1). For any nonempty E ⊂ [1,2] with upper Minkowski dimension β and Legendre–Assouad function ν_E^♯, we resolve Problems 5.1 and 5.4 of Roos and Seeger (arXiv:2511.11283) by proving that the closure of the L^p → L^q type set of M_E^Σ equals the convex region S(E) ⊂ Q(β, β) cut out by ν_E^♯. We also establish sharp restricted weak-type equivalences on the oscillatory boundary regimes, strong-type bounds on open boundary edges (unconditionally on (Q_1, Q_4,dim_A E) and planar (Q_2,1, Q_4,1), and under finite characteristics on (Q_2,β, Q_3,β) for β < 1 and affine segments), and a complete local Lorentz characterization on (Q_2,1, Q_3,1) for d ≥ 3. The proof pairs curved polar-dual TT* and planar conic bilinear restriction with a non-inductive two-dimensional closure combining a compact-Fourier majorant with Zahl's multiplicity bound."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/roos-seeger-2511-11283-legendre-assouad"
-date-released: "2026-12-20"
+date-released: "2026-12-24"
 doi: "10.5281/zenodo.25403094"
 identifiers:
   - type: doi
@@ -18,6 +18,9 @@ identifiers:
     description: "Zenodo Concept DOI (always resolves to the latest version)"
 keywords:
   - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
   - "Spherical maximal function"
   - "Legendre-Assouad function"
   - "Lp-improving estimates"

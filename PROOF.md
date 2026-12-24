@@ -2,6 +2,7 @@
 
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/roos-seeger-2511-11283-legendre-assouad>
+- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25403094>
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
@@ -15,7 +16,7 @@ In their survey on spherical maximal functions, Roos and Seeger~\cite{RoosSeeger
 
 Using intermediate spherical-cap Knapp examples, Roos and Seeger~\cite{RoosSeeger2025} derived a necessary condition in terms of the Legendre--Assouad function $\nu_E^\sharp$ introduced by Beltran, Roos, and Seeger~\cite{BeltranRoosSeeger2026} and Beltran, Roos, Rutar, and Seeger~\cite{BeltranRoosRutarSeeger2025}, and conjectured in Problem~5.4 that this necessary condition is also sufficient throughout $\mathcal{Q}(\beta,\beta)$. Intuitively, for each resolution $\delta$ and window scale $|J| \in [\delta, 1]$, the local covering number $N(E \cap J, \delta)$ measures how densely $E$ clusters at scale $\delta$ inside length-$|J|$ windows; weighting by $|J|^{-\alpha}$ interpolates continuously between global Minkowski packing ($\alpha = 0$) and local quasi-Assouad concentration ($\alpha \ge \gamma$), so the inequality $\Psi_E(1/p, 1/q) \le 0$ in~(eq:Psi-def) asserts precisely that no multi-scale spherical-cap packet breaks the $L^p \to L^q$ bound.
 
-In this paper we resolve Problems~5.1 and~5.4 of Roos and Seeger~\cite{RoosSeeger2025} affirmatively across all dimensions $d \ge 2$, proving more generally that $\nu_E^\sharp$ governs the exact closure $\overline{\mathcal{T}_E^\Sigma}$ for every smooth strictly convex hypersurface $\Sigma = \partial\Omega_\Sigma \subset \R^d$ enclosing the origin (without central symmetry) and every nonempty subset $E \subset [1,2]$ (Theorem~(thm:main-local) and Corollary~(cor:laconj)). We also establish sharp quantitative restricted weak-type equivalences, open-edge strong-type upgrades, and the local Lorentz characterization on $(Q_{2,1}, Q_{3,1})$ along the boundary $\partial S(E)$ (Theorem~(thm:endpoints)).
+In this paper we resolve Problems~5.1 and~5.4 of Roos and Seeger~\cite{RoosSeeger2025} affirmatively across all dimensions $d \ge 2$, proving more generally that $\nu_E^\sharp$ governs the exact closure $\overline{\mathcal{T}_E^\Sigma}$ for every smooth strictly convex hypersurface $\Sigma = \partial\Omega_\Sigma \subset \R^d$ enclosing the origin (without central symmetry) and every nonempty subset $E \subset [1,2]$ (Theorem~(thm:main-local) and Corollary~(cor:laconj)). We also establish sharp quantitative restricted weak-type equivalences, open-edge strong-type upgrades, and the local Lorentz characterization on $(Q_{2,1}, Q_{3,1})$ along the boundary $\partial S(E)$ (Theorem~(thm:endpoints)). For a distinct problem from the same survey~\cite{RoosSeeger2025}, our sibling note~\cite{Le2026EndpointSparse} resolves Problem~4.3(i) on endpoint sparse domination along both open boundary edges of Lacey's quadrangle for the full Euclidean spherical maximal operator.
 
 ### Standing definitions and main theorems
 
@@ -668,7 +669,7 @@ Interpolating with estimate~(eq:2d-L5) of Proposition~(prop:bilinear-2d)\textup{
 
 ## Verification and Acknowledgments
 
-The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject.
+The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. This note is not formalized in Lean.
 
 ## References
 
@@ -683,6 +684,8 @@ The language models Gemini 4 Carbon, Gemini 4 Neon, and Claude Opus 5.5 did the 
 - **[Candy2019]** T.~Candy, *Multi-scale bilinear restriction estimates for general phases*, Math. Ann. **375** (2019), no.~1--2, 777--843.
 
 - **[Grafakos2014]** L.~Grafakos, *Classical Fourier Analysis*, 3rd ed., Grad. Texts in Math., vol.~249, Springer, New York, 2014.
+
+- **[Le2026EndpointSparse]** L.~V.~H.~Le, *Endpoint sparse domination on both open boundary edges for the spherical maximal operator*, Hexagon preprint 2612.04093, Zenodo, 2026, <https://doi.org/10.5281/zenodo.25399541>.
 
 - **[LeeJ2011]** J.~Lee, *Endpoint estimates for bilinear oscillatory integral operators related to restriction to the cone*, Trans. Amer. Math. Soc. **363** (2011), no.~2, 763--800.
 
